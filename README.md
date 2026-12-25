@@ -154,7 +154,7 @@ https://ghproxy.net/raw.githubusercontent.com/pdone/lx-music-source/main/xinghai
 | [grass](#grass) | 🔴 失效 |
 | [ikun](#ikun) | 🔴 失效 |
 
-检测时间：2026-12-25 05:44（北京时间）
+检测时间：2026-12-26 05:45（北京时间）
 <!-- HEALTH-CHECK:END -->
 
 ## 数据来源
